@@ -1,0 +1,42 @@
+# ---- dependencies ----
+**/node_modules/
+.pnp
+.pnp.js
+
+# ---- build output ----
+**/.next/
+**/out/
+**/dist/
+**/build/
+**/.turbo/
+
+# ---- desktop build artifacts (large; distributed via GitHub Releases) ----
+desktop-shell/server/
+desktop-shell/portable/
+desktop-shell/dist/
+
+# ---- the other (empty scaffold) OpenCut clone, not part of this project ----
+repo/
+
+# ---- local test / tooling artifacts ----
+output/
+.playwright-cli/
+.claude/
+
+# ---- env & secrets ----
+**/.env
+**/.env.local
+**/.env*.local
+
+# ---- packaged binaries / archives ----
+*.zip
+*.exe
+*.7z
+*.asar
+
+# ---- misc ----
+*.log
+.DS_Store
+Thumbs.db
+**/*.tsbuildinfo
+classic/.content-collections/
